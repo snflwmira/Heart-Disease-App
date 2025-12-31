@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932704897107",
+    "project_id": "heartdisease4",
+    "storage_bucket": "heartdisease4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932704897107:android:72811398971e4350d61ea6",
+        "android_client_info": {
+          "package_name": "com.example.mirah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARj232Y7j2NK3u5e1HoaaUdpLiex0Bi0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
